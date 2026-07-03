@@ -1,0 +1,16 @@
+Gestion del Backlog y Definicion de Terminado
+
+1. ¿Que 2 tareas del backlog harias primero?
+- Disenar el modelo de datos e implementar la base de datos (Entidades Reporte y Evento).
+- Crear los endpoints basicos de la API (CRUD) para registrar y consultar la informacion.
+
+2. ¿Por que son las mas importantes?
+Porque constituyen el cimiento de la aplicacion. Sin una estructura de datos clara y sin las rutas de la API, no hay un lugar donde guardar los reportes o eventos de la comunidad, haciendo imposible conectar la interfaz o implementar funciones como el login y los contadores.
+
+3. ¿Que significa que una tarea este "terminada"?
+Significa que el codigo cumple con el requerimiento, funciona de forma segura y ya esta integrado en el proyecto sin romper ninguna funcionalidad anterior.
+
+Criterios de Terminado:
+- Funciona correctamente: El codigo cumple su objetivo en la plataforma (ej. el formulario guarda el reporte).
+- Fue probada localmente: Se verifico que no genera errores en el servidor ni en las rutas.
+- Quedo registrada en Git: Los cambios se subieron con push al repositorio remoto en GitHub.

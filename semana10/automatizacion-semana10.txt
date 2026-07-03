@@ -1,0 +1,14 @@
+Flujo de Automatizacion con n8n y Telegram
+
+1. ¿Que evento activa el flujo?
+El flujo se activa mediante un nodo de Webhook en n8n cada vez que un ciudadano registra con exito un nuevo "Reporte" de una incidencia en la plataforma comunitaria.
+
+2. ¿Que mensaje se enviaria a Telegram?
+Se enviaria un mensaje sintetizado al canal del equipo de veeduria que diga:
+"¡Alerta de Veeduria! Se ha registrado un nuevo reporte sobre [Tipo de Incidente]. Ubicacion general: [Sector/Barrio]. Por favor, ingresar a la plataforma para revisar los detalles y hacer seguimiento."
+
+3. ¿Que informacion no deberia enviarse por seguridad?
+Por estrictas razones de seguridad y privacidad, bajo ninguna circunstancia se deben enviar en el mensaje de Telegram:
+- Datos personales del ciudadano que reporta (nombres completos, telefonos, correos o documentos de identidad).
+- Direcciones exactas con numero de casa o apartamento (solo se comparte el sector o barrio general).
+- Credenciales, contrasenas, tokens de acceso o claves del sistema.

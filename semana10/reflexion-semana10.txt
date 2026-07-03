@@ -1,0 +1,9 @@
+Las metodologías ágiles permiten que una comunidad 
+priorice las necesidades más urgentes a través del backlog,
+ adaptándose rápido a los problemas del entorno. Por su parte, 
+ la automatización con herramientas como n8n optimiza el tiempo del equipo de veeduría
+  al eliminar tareas repetitivas y manuales de control. 
+  Finalmente, canales como Telegram centralizan la comunicación,
+   enviando alertas inmediatas que mantienen a los ciudadanos informados en tiempo real
+    sobre el estado de sus reportes. Integrar estos tres pilares tecnológicos garantiza una estructura organizada,
+     transparente y eficiente, facilitando que la comunidad ejerza un control social oportuno y coordinado.

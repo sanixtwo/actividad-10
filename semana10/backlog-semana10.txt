@@ -1,0 +1,24 @@
+Historias de Usuario - Plataforma Comunitaria y Veeduria Ciudadana
+
+1. Como ciudadano quiero registrar un reporte con ubicacion y descripcion para dejar evidencia publica de una problematica en mi barrio.
+
+2. Como veedor comunitario quiero consultar la lista de reportes disponibles para priorizar las necesidades mas urgentes de la comunidad.
+
+3. Como ciudadano quiero apoyar un reporte existente para visibilizar que es un problema que afecta a muchos vecinos.
+
+4. Como administrador de la plataforma quiero validar los reportes nuevos antes de que sean publicos para evitar informacion falsa o spam.
+
+
+Historias de usuario ordenadas de MAYOR a MENOR prioridad:
+
+1. Prioridad Alta: Como ciudadano quiero registrar un reporte con ubicacion y descripcion para dejar evidencia publica de una problematica en mi barrio.
+   (Motivo: Es la funcionalidad principal; sin registrar datos, la plataforma no tiene contenido).
+
+2. Prioridad Alta: Como veedor comunitario quiero consultar la lista de reportes disponibles para priorizar las necesidades mas urgentes de la comunidad.
+   (Motivo: Permite visualizar la informacion recolectada para que la veeduria empiece a trabajar).
+
+3. Prioridad Media: Como ciudadano quiero apoyar un reporte existente para visibilizar que es un problema que afecta a muchos vecinos.
+   (Motivo: Ayuda a democratizar la plataforma y destacar los problemas mas graves a traves del contador de apoyos).
+
+4. Prioridad Baja: Como administrador de la plataforma quiero validar los reportes nuevos antes de que sean publicos para evitar informacion falsa o spam.
+   (Motivo: Es una funcion de control importante para la calidad de los datos, pero puede implementarse despues de tener el flujo basico funcionando).
